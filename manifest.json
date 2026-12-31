@@ -1,0 +1,19 @@
+{
+  "name": "Genre Column",
+  "description": "See genre estimates beside tracks in playlists and Liked Songs. Hover for more genres and the source.",
+  "preview": "preview.png",
+  "main": "genre-column.js",
+  "readme": "README.md",
+  "authors": [
+    {
+      "name": "mohankamath",
+      "url": "https://github.com/mohankamath"
+    }
+  ],
+  "tags": [
+    "genre",
+    "playlist",
+    "tracklist",
+    "metadata"
+  ]
+}
